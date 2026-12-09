@@ -1,0 +1,6 @@
+# Install after the base backend requirements when preparing the training environment.
+torch>=2.2,<3.0
+torchvision>=0.17,<1.0
+opencv-python-headless>=4.9,<5.0
+numpy>=1.26,<3.0
+scikit-learn>=1.4,<2.0

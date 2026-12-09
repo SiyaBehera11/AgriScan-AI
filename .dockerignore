@@ -1,0 +1,14 @@
+.git
+.gitignore
+.pytest_cache
+__pycache__
+*.py[cod]
+backend/.venv
+backend/data
+backend/models
+backend/uploads
+frontend/node_modules
+frontend/dist
+frontend/tsconfig.tsbuildinfo
+outputs
+work
